@@ -15,6 +15,6 @@
     "displayName": "Music & EQ",
     "description": "Media player with 10-band equalizer",
     "category": "Audio",
-    "allowMultiple": false //well that seems to be soon?
+    "allowMultiple": false 
   }
 }
