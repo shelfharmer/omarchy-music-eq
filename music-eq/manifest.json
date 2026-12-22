@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "custom.music-eq",
+  "name": "Music & Equalizer",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "MPRIS media overlay with 10-band PipeWire equalizer and spectrum visualizer",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Music & EQ",
+    "description": "Media player with 10-band equalizer",
+    "category": "Audio",
+    "allowMultiple": false
+  }
+}
