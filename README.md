@@ -17,12 +17,11 @@ Native Quickshell bar widget and popup panel for **Omarchy 4.6+** combining MPRI
 
 ## Installation
 
-1. Copy `manifest.json` and `Panel.qml` into your user plugins directory:
+1. Clone the repository and copy the `music-eq` folder into your user plugins directory:
    ```bash
-   git clone https://github.com / shelfharmer / omarchy-music-eq
+   git clone https://github.com/shelfharmer/omarchy-music-eq
    mkdir -p ~/.config/omarchy/plugins
    cp -r omarchy-music-eq/music-eq ~/.config/omarchy/plugins/
-
    ```
 
 2. Add `"custom.music-eq"` to your bar layout in `~/.config/omarchy/shell.json` (for example, inside `centerEnd` or `right`):
@@ -36,6 +35,7 @@ Native Quickshell bar widget and popup panel for **Omarchy 4.6+** combining MPRI
    ```bash
    omarchy shell restart
    ```
+
 
 ## License
 
