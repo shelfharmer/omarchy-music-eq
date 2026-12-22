@@ -32,8 +32,9 @@ Native Quickshell bar widget and popup panel for **Omarchy 4.6+** combining MPRI
    ```
 
 3. Restart the shell to load the widget:
-   ```bash
-   omarchy shell restart //you probably can skip this part if hot-load or smth is enabled 
+   (you can skip this part if hot-load or smth is enabled) 
+   ```bash                                 
+   omarchy shell restart  
    
    ```
 
