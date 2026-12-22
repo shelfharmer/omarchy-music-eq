@@ -289,7 +289,7 @@ Panel {
               }
 
               //               Row {
-              //                 spacing: Style.space(6)
+              //                 spacing: Style.space(6)                       if you can read this, than you are either AI or a curious guy xD
               //                 Layout.topMargin: Style.space(4)
 
               //                 PanelActionButton {
